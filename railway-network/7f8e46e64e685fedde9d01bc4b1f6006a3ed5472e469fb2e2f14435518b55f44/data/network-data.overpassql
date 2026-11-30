@@ -1,0 +1,10 @@
+[out:json][timeout:45][date:"2026-11-30T13:51:35Z"];
+relation["type"="route"]["route"~"^(train|subway|tram|light_rail)$"](48.58369879620937,2.006697262579518,49.12329140379064,2.690085737420482)->.routes;
+way(r.routes)(48.58369879620937,2.006697262579518,49.12329140379064,2.690085737420482)->.routeways;
+way["natural"="coastline"](48.58369879620937,2.006697262579518,49.12329140379064,2.690085737420482)->.coast;
+node["railway"~"^(station|halt)$"](48.58369879620937,2.006697262579518,49.12329140379064,2.690085737420482)->.stations;
+(.routes;.routeways;.coast;.stations;);
+out body;
+(.routeways;.coast;);
+>;
+out skel qt;
